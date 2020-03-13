@@ -21,7 +21,7 @@ FinTS server running at: 127.0.0.1:3000/cgi-bin/hbciservlet
 
 (Selection not recorded)
 
-### Login Information:
+### Login Information
 ```python
 from fints.client import FinTS3PinTanClient
 f = FinTS3PinTanClient(
